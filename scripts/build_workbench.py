@@ -335,9 +335,9 @@ def job_ticket(x: float, y: float) -> str:
   <path d="M{n(x + 14)} {n(y + 50)} H{n(x + w - 18)}" stroke="{ASH}" stroke-width="1"/>
   <path d="M{n(x + 14)} {n(y + 70)} H{n(x + w - 18)}" stroke="{ASH}" stroke-width="1"/>
   <path d="M{n(x + 14)} {n(y + 90)} H{n(x + w - 18)}" stroke="{ASH}" stroke-width="1"/>
-  {outline("agentic review loops", "body", x + 14, y + 48, INK, size=12.5)}
-  {outline("local tools with manners", "body", x + 14, y + 68, INK, size=12.5)}
-  {outline("systems people can keep", "body", x + 14, y + 88, INK, size=12.5)}
+  {outline("Manus · local tools", "body", x + 14, y + 48, INK, size=12.5)}
+  {outline("Nuskha · Urdu audio", "body", x + 14, y + 68, INK, size=12.5)}
+  {outline("Football · possession", "body", x + 14, y + 88, INK, size=12.5)}
 </g>'''
 
 
@@ -346,12 +346,12 @@ def hanging_tools() -> str:
         (156, "PYTHON", tool_hammer, "4.8s", "0s"),
         (266, "TS", tool_saw, "5.2s", "0.3s"),
         (376, "JS", tool_file, "5.6s", "0.1s"),
-        (486, "GO", tool_wrench, "4.6s", "0.5s"),
+        (486, "RUST", tool_wrench, "4.6s", "0.5s"),
         (596, "SQL", tool_square, "5.4s", "0.2s"),
         (706, "C++", tool_tongs, "5.0s", "0.4s"),
-        (816, "C", tool_chisel, "5.8s", "0.15s"),
+        (816, "JAVA", tool_chisel, "5.8s", "0.15s"),
         (926, "PHP", tool_mallet, "4.9s", "0.35s"),
-        (1036, "SHELL", tool_awl, "5.3s", "0.25s"),
+        (1036, "DART", tool_awl, "5.3s", "0.25s"),
     ]
     hook_y = 122
     parts = [rail_stamp(48, 104, "LANGUAGES", 102)]
@@ -373,7 +373,7 @@ def ingot_rack() -> str:
         (122, "THREE.JS", BONE, ASH),
         (134, "NODE", ASH, "#9C9484"),
         (140, "FASTAPI", BONE, ASH),
-        (130, "DJANGO", ASH, "#9C9484"),
+        (130, "EXPRESS", ASH, "#9C9484"),
     ]
     bits = [
         f'<rect x="52" y="318" width="8" height="292" fill="{IRON}"/>',
@@ -392,10 +392,10 @@ def hearth_basin() -> str:
     tags = [
         (708, 598, "OPENAI", -12),
         (768, 628, "ANTHROPIC", 8),
-        (838, 636, "LANGCHAIN", -6),
-        (900, 618, "MCP", 14),
-        (892, 568, "HF", -8),
-        (746, 558, "TORCH", 10),
+        (838, 636, "GEMINI", -6),
+        (900, 618, "OCR", 14),
+        (892, 568, "CV", -8),
+        (746, 558, "SKLEARN", 10),
     ]
     bits = [
         '<ellipse cx="810" cy="600" rx="128" ry="52" fill="url(#hearth)">'
@@ -410,7 +410,7 @@ def hearth_basin() -> str:
         f'<ellipse cx="828" cy="594" rx="18" ry="8" fill="{GOLD}" opacity=".8"/>',
         f'<ellipse cx="786" cy="598" rx="14" ry="7" fill="{EMBER}"/>',
         f'<ellipse cx="818" cy="586" rx="10" ry="5" fill="{GOLD}"/>',
-        rail_stamp(748, 542, "AGENTS", 70),
+        rail_stamp(748, 542, "AI", 70),
     ]
     for x, y, label, rot in tags:
         tw = max(ts.measure(label, "tag", size=10, tracking=0.04) + 12, 36)
@@ -429,12 +429,12 @@ def crate_pile() -> str:
     """A loading-dock pile, not a 2x3 card grid. Different sizes, stacked, one offset."""
     return "\n".join(
         [
-            crate(980, 488, 148, 86, "AWS"),
+            crate(980, 488, 148, 86, "VERCEL"),
             crate(1036, 434, 108, 58, "DOCKER"),
-            crate(958, 572, 108, 70, "K8S"),
-            crate(1074, 560, 92, 66, "BASH"),
-            crate(990, 640, 126, 48, "TERRAFORM"),
-            crate(1088, 624, 80, 64, "CLOUDFLARE", rot=-3),
+            crate(958, 572, 108, 70, "MAVEN"),
+            crate(1074, 560, 92, 66, "CMAKE"),
+            crate(984, 640, 104, 48, "FLUTTER"),
+            crate(1088, 624, 80, 64, "TAURI", rot=-3),
         ]
     )
 
@@ -460,10 +460,10 @@ def build_workbench_scene() -> None:
         jar(cx, 476, name)
         for cx, name in (
             (348, "POSTGRES"),
-            (414, "REDIS"),
-            (480, "MONGO"),
+            (414, "DRIZZLE"),
+            (480, "LANCEDB"),
             (546, "SQLITE"),
-            (612, "PGVECTOR"),
+            (612, "SQL-SRV"),
         )
     )
 
@@ -484,7 +484,7 @@ def build_workbench_scene() -> None:
 
   {outline("The workbench", "plate", 600, 56, BONE, "middle")}
   <path d="M430 68 H770" stroke="{BRASS}" stroke-width="1" opacity=".7"/>
-  {outline("What is actually on the bench", "eyebrow", 600, 90, MUTE, "middle")}
+  {outline("Tools behind the public builds", "eyebrow", 600, 90, MUTE, "middle")}
 
   {pegboard(40, 100, 1120, 186)}
   {hanging_tools()}
@@ -498,7 +498,7 @@ def build_workbench_scene() -> None:
 {rle_rects(TEACUP, 372, 400, 4)}
   {letter_stamp(422, 402, "PY")}
   {letter_stamp(454, 402, "TS")}
-  {letter_stamp(486, 402, "GO")}
+  {letter_stamp(486, 402, "RS")}
 {sitting_dragon(508, 330, 3)}
   {lantern}
   {anvil(640, 332)}
