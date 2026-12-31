@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360" role="img" aria-label="Dragon egg projector">
+  <defs>
+    <linearGradient id="holoBeam" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#F6C462" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F6C462" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="holoCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6C462" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#9B4A26" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="holoStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F6C462"/>
+      <stop offset="100%" stop-color="#F46830"/>
+    </linearGradient>
+    <filter id="hGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- projection beam -->
+  <polygon points="230,318 290,318 350,80 170,80" fill="url(#holoBeam)">
+    <animate attributeName="opacity" values="0.5;1;0.5" dur="3s" repeatCount="indefinite"/>
+  </polygon>
+
+  <!-- Floating dragon egg -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -8; 0 0" dur="4s" repeatCount="indefinite"/>
+    <g transform="translate(195 119) scale(3.8)"><!-- hatchling --></g>
+  </g>
+
+  <!-- projector base -->
+  <g filter="url(#hGlow)">
+    <ellipse cx="260" cy="322" rx="90" ry="14" fill="#21262C" stroke="#955039" stroke-width="1.5"/>
+    <ellipse cx="260" cy="316" rx="60" ry="9" fill="#101317" stroke="url(#holoStroke)" stroke-width="1.5"/>
+    <ellipse cx="260" cy="316" rx="24" ry="4" fill="#F6C462" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
+
+  <!-- base status lights -->
+  <circle cx="180" cy="322" r="2.5" fill="#6E9C90"><animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+  <circle cx="196" cy="325" r="2.5" fill="#F6C462"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.8s" repeatCount="indefinite"/></circle>
+  <circle cx="340" cy="322" r="2.5" fill="#F46830"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+
+  <!-- ambient particles rising in beam -->
+  <circle r="1.5" fill="#F6C462"><animateMotion path="M 240 310 L 220 90" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="5s" repeatCount="indefinite"/></circle>
+  <circle r="1.5" fill="#F46830"><animateMotion path="M 275 310 L 300 95" dur="6s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="6s" begin="1.5s" repeatCount="indefinite"/></circle>
+  <circle r="1.2" fill="#9B4A26"><animateMotion path="M 260 310 L 258 85" dur="4.4s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="4.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+</svg>

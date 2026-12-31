@@ -37,6 +37,9 @@ deliberately not neon, not a cockpit, not a dashboard, and not a nursery.
 | `scripts/build_workbench.py` | Regenerates the forge workbench scene (`corkboard.svg`) |
 | `scripts/typeset.py` | The type system: faces, the scale, and glyph outlining |
 | `scripts/sprite_lab.py` | Rasterizes a sprite table to a big PNG in `/tmp` |
+| `scripts/nightfall.py` | Pixel lake, animated valley and egg sprites. Rebuilt with the atelier. |
+| `scripts/forge_graph.py` | Recolors the original night-rainbow terrain and embeds the projector and hatchling. |
+| `.github/workflows/profile-3d.yml` | Publishes the daily Commit Mountains chart to `output-3d/profile-forge.svg`. |
 | `.github/workflows/snake.yml` | Contribution snake to the `output` branch |
 
 Older filenames (`hero-banner.svg`, `constellation.svg`, `hologram.svg`, `graph-*.svg`,
@@ -149,7 +152,7 @@ just a smaller size, and all SVG content stays ASCII.
 ## 4. Regenerating pixel scenes
 
 ```bash
-pip install fonttools uharfbuzz
+pip install fonttools uharfbuzz Pillow
 python3 scripts/build_atelier.py
 python3 scripts/build_intro.py
 python3 scripts/build_workbench.py

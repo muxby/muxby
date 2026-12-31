@@ -30,6 +30,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: Apply the forge palette and hatchling animation
+        run: python3 scripts/forge_graph.py profile-3d-contrib
+
       - name: Publish to output-3d branch
         uses: crazy-max/ghaction-github-pages@v4
         with:

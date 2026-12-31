@@ -1504,6 +1504,8 @@ def ruined_tower(x: float, y: float) -> str:
 def build_hero() -> None:
     """Night forge yard. Type sits in the sky, the dragon holds the middle,
     the floor is a hearth. Every moving part is CSS."""
+    from nightfall import lake
+
     w, h = 1200, 480
     size = 7
     ox = 330
@@ -1623,6 +1625,7 @@ def build_hero() -> None:
     <animate attributeName="opacity" values=".4;1;.4" dur="1.8s" repeatCount="indefinite"/>
   </rect>
 {chimney_svg}
+  {lake()}
   <!-- near bank into the hearth -->
   <path d="M0 348 C 200 322, 400 338, 600 328 C 820 316, 1020 340, 1200 330 L1200 {h} L0 {h} Z" fill="#1A2421"/>
   <rect x="0" y="392" width="{w}" height="88" fill="url(#forgeFloor)"/>
@@ -1977,6 +1980,8 @@ def main() -> None:
     build_dragon_camp()
     build_tiny_dragon()
     build_napping()
+    from nightfall import build_scenes
+    build_scenes()
     build_hero()
     build_avatar.build()
     import build_roadmap

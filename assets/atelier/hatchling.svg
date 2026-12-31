@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-18 -26 72 70"><g id="nest" shape-rendering="crispEdges" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <style>
+    #shell{animation:tilt 8s steps(2) infinite;transform-origin:17px 36px}
+    @keyframes tilt{0%,10%,22%,33%,100%{transform:rotate(0)}14%,26%{transform:rotate(-9deg)}18%,30%{transform:rotate(9deg)}}
+    #cap{animation:crack 8s steps(6) infinite;transform-origin:17px 21px}
+    @keyframes crack{0%,33%,92%,100%{transform:none}40%,83%{transform:translate(-6px,-17px) rotate(-18deg)}}
+    #baby{animation:hatch 8s steps(7) infinite}
+    @keyframes hatch{0%,33%,92%,100%{transform:translateY(25px)}44%,82%{transform:translateY(0)}65%{transform:translateY(2px)}}
+    #heart{animation:love 8s steps(10) infinite}
+    @keyframes love{0%,46%,78%,100%{opacity:0}48%{opacity:1}74%{transform:translateY(-11px);opacity:1}}
+    #lids{animation:wink 8s steps(1) infinite}
+    @keyframes wink{0%,58%,71%{opacity:0}56%,69%{opacity:1}}
+    @media(prefers-reduced-motion:reduce){#nest *{animation:none!important}#cap{transform:translate(-6px,-17px) rotate(-18deg)}#lids{opacity:0}}
+    </style>
+    <defs><clipPath id="rim"><rect x="0" y="-12" width="35" height="39"/></clipPath></defs>
+    <g id="shell"><g clip-path="url(#rim)"><g id="baby"><g transform="translate(2 -4)"><image width="30" height="32" style="image-rendering:pixelated" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAgCAYAAAAFQMh/AAACZElEQVR42q1XPUgcQRT+9ljJpUhCjkVx2aCFlSgcgZAtdU+wVg5Spj8IaBcsrrAIgRQWCdeGlIFgkS5wWa9cSKGSkMriikOJbKMiCgEvhZnN3OybN7N7ebDM7ry/e+998+adAw15k/5QvKenxw4syVavwhlJers5YzZOhR5HFZOAjZEy8m6ZFP4Pcm2jCJfWcbDsaWXqe2mh7DimCF+3W1iKVgAAgxfPtIaCtx8BAL24i5fbnfHABSBzaku28mzEB8sejtKzwvWb8x6gvpcWj1ikuYxTWY8DpDbVMpCefj7E2v4l1vYvSVmKzwGRdSxH6z+aY41QfFO2KiIl4uGE32xvoAyfsu+Ij63gBq8G/xLwaXFi7CbR/P47e5ftp6fHTkVsRmGAbtPPBOOTCyysNrCw2ijkTOjEJxfZXrfpIwoDbAU35s7VSauIvnwlebv9c6zP3s9WmX781emkVXtwxckgFzVFwpnqlNLrNn3EySBXc1cOX61HJ60imh7ltb79ymfnyVQuW8KOzjbbMqmzKJyoq0kvl2oZyeovo87i3edVvH83M7JSZ5iKFkCGbLcIYmc3Q5qxCfR3Ems72XFSARaFgb1Thh+FQQ5YI6im0v344R1rp5ScrK+mObsW5VZGdSyqjjq6+nDNdjBxVbryh65XT9Xq1o77SLR1ZW8nXdMoSzp7LtUqgVvhaPre2A51rdPhxli53jZ1lutL1dU4c+nmLQ7d6jk2zV1WE4jOOLdfal7zJv1he742PPqZDHuNmZG1PV/LPTo5bqJxuCmz5V2DBp9yYzFyulQb/0mYzqStnEp/ANOPSETuJtauAAAAAElFTkSuQmCC"/><g id="lids"><rect x="9" y="9" width="3" height="1" fill="#C0431F"/>
+<rect x="9" y="10" width="3" height="1" fill="#14161A"/>
+<rect x="9" y="11" width="3" height="1" fill="#C0431F"/>
+<rect x="17" y="9" width="3" height="1" fill="#C0431F"/>
+<rect x="17" y="10" width="3" height="1" fill="#14161A"/>
+<rect x="17" y="11" width="3" height="1" fill="#C0431F"/></g></g></g></g>
+    <image width="34" height="38" style="image-rendering:pixelated" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAmCAYAAACh1knUAAABRklEQVR42mNgGAWjYBSMglEwCkbBKBgFo2AUkAf6bJX+D6Q8XNHTGXb/cSnus1X6///JYork8ZkPB/kmqv+fzrDDqhhmCQyTIw8zG5v5TLgcFR4tAw/GPlul/4XLG1HkC5c3UiT/8DszCp8FXwiFR8swMDAwwA05V9AJlzOaUM5QuLyRgSGyHsMSZMfA5J9tmY03NhixRU9ZiiSKmJRPKoojkB1DDEB3RNec5wwTz9xmJCpqkAE2R+ATx+cIXABr1HTNec6AHiqkOthoQjlWR3TNeY5VL0aIoAcZOY4gFFrY7GDCpRDZ5RIuQlgNJDaN4EsbROUa5CiScBFieLHnHYrjiI1/fFGCM9eg5yAGBgai0wu6Q9EdgS/aCaYHUh2DKyQIpT2iEya28oWSNEG2Q5BDB18IIacFUnIgWVkV3VHUyP6DBgAANMvbZ70aW40AAAAASUVORK5CYII="/><g id="cap"><image width="34" height="38" style="image-rendering:pixelated" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACIAAAAmCAYAAACh1knUAAABrklEQVR42u2WMU/CQBTH3136CUhMgJHEzUXjysbI4OAgcTKB2aYDbpC41QFwccHNdOjm4MhCumr5ACadGoWQMLLWAcH22rt7d00n+08uJH3Xdz/e+78DApq6PT+Osp4/vn8SnXyG7uGT10H2pov7SAeKqED0uzWot3uo/V9vU3h4/kbDGNgqqEAAANTbPejDFAAgwlSHoiFungCOTncLId+0dzDdmtBTUpAURFwSGN+0lWGEFcmEQMCcTe4Sn3EYJbMmjCn69uuF0oiKDEyF94PMD0i/YO4gym2JwoQoTRKnRUbe5Htjxj2hI5rlDTTE9RUXSjYEbHsor4RFiZdbOL6qU5FHlG3LcrZBv8x6QsUjbHsSZt1D+Kb9l3S9yB7T32rlMSh3aqqtCixnm3RyFkahZdipSnmk2qrw/bJfGhCyqaJFmY93KO+5UfRFpXWhAQC4Tigs6bgzFCaUxeerrRzEdUKwvIDwNo87Q7C8gPAOi8ezqjhfbcHyAuI6If4XcdRsRB+XJ4c1ajZS8Sh8OSxeXPS+7F9bCoZNwh6mG1eSLEneeKlSpUqVKvXv9AO6nvUUHZmDNgAAAABJRU5ErkJggg=="/></g></g><g transform="translate(31 0)"><g id="heart"><image width="7" height="6" style="image-rendering:pixelated" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAGCAYAAAAPDoR2AAAAZElEQVR42l2MMRGAMBAE9w1gIGiIghhAQYyACjBAR4uCVJhAQzDwCHgK5pkM2+7eAVBzNN2SAeiWrOZoAFJztLBMXOOM0w0dWvSVAGGZuI8VLfpF4rftAqDfTxGvPHDBnzYAeAAGpyinXRkyswAAAABJRU5ErkJggg=="/></g></g></g></svg>

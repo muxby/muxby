@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/atelier/hero-blood-moon.svg" width="100%" alt="Night yard under a blood moon" />
+<img src="assets/atelier/hero-blood-moon.svg" width="100%" alt="Mubeen’s forge under the blood moon, with a fire-breathing dragon and village lights reflected on the lake" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fraunces&weight=500&size=19&letterSpacing=1.5px&duration=3600&pause=1400&color=C9A227&center=true&vCenter=true&width=720&height=40&lines=Software%2C+systems%2C+and+work+that+ships;Built+to+be+used%2C+not+just+demoed" alt="Software, systems, and work that ships" />
 
@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/muxby/muxby/output/github-contribution-grid-snake-sky.svg" width="100%" alt="Contribution snake" />
+<img src="https://raw.githubusercontent.com/muxby/muxby/output/github-contribution-grid-snake-sky.svg" width="100%" alt="A dragon flies over the castle as the golden snake collects GitHub contributions below" />
 
 <img src="assets/atelier/divider-ember.svg" width="100%" alt="" />
 
@@ -228,6 +228,16 @@ Evaluation a skeptic would still respect.
 
 </div>
 
+
+<!-- 07 commit mountains -->
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/muxby/muxby/output-3d/profile-forge.svg" width="100%" alt="Commit Mountains — 3D contribution history, activity radar and language chart with a hatching pixel dragon" />
+
+<img src="assets/atelier/divider-ember.svg" width="100%" alt="" />
+
+</div>
 
 <!-- 08 close -->
 
